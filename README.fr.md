@@ -82,7 +82,6 @@ Le guide complet est dans `LISEZMOI.txt`, dans le zip.
 
 - Les vraies parties en ligne entre deux PC ont révélé des bugs. Ils sont corrigés dans nos tests sur un seul PC, mais ce n'est pas encore confirmé entre deux PC.
 - En ligne, un court délai reste visible sur l'allié, les orbes, le compteur de ressources, la vie et la réanimation.
-- L'ultime Jugement n'a pas été essayée sur un vrai boss.
 - La coop locale n'a pas été testée avec deux vraies manettes.
 - Une fois, pendant les tests, la vague suivante n'a pas démarré après la boutique dans une partie en ligne.
 - Une mise à jour du jeu peut casser le mod.

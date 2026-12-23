@@ -80,7 +80,6 @@ The full guide is in `README.txt`, inside the zip.
 
 - Online play between two PCs had bugs in real games. They are fixed in our tests on one PC, but this is not yet confirmed between two PCs.
 - Online, a short delay remains on your ally, orbs, the resource counter, health and revives.
-- The Judgement ultimate has not been tried on a real boss.
 - Local co-op has not been tested with two physical gamepads.
 - Once, in testing, the next wave did not start after the shop in an online game.
 - A game update can break the mod.
