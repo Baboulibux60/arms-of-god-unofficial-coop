@@ -45,7 +45,7 @@ Dans Purgatoire, on peut relever son allié. Vous partagez aussi une jauge d'**o
 
 ## Installation
 
-Il faut Arms of God sur Steam, sous Windows. **Les deux joueurs installent la même version du mod** et doivent avoir la même version du jeu.
+Il faut Arms of God sur Steam, sous Windows. **Les deux joueurs installent la même version du mod** (deux versions différentes ne marchent pas ensemble) et doivent avoir la même version du jeu.
 
 1. Fermez le jeu.
 2. Téléchargez le zip depuis la [page des versions](../../releases) et extrayez-le.
@@ -57,7 +57,7 @@ Il faut Arms of God sur Steam, sous Windows. **Les deux joueurs installent la m�
 
 ## Comment jouer
 
-**En ligne :** l'hôte clique sur **COOP** → **CRÉER UNE PARTIE** → **INVITER UN AMI**. L'ami accepte l'invitation Steam, l'hôte choisit le mode, puis chacun clique sur **PRÊT**.
+**En ligne :** l'hôte clique sur **COOP** → **CRÉER UNE PARTIE** → **INVITER UN AMI**. L'ami accepte l'invitation Steam, l'hôte peut changer le mode avec le bouton **MODE**, puis chacun clique sur **PRÊT**.
 
 **Sur un seul PC :** branchez deux manettes, ou une manette en plus du clavier et de la souris. Cliquez sur **COOP** → **JOUER À DEUX ICI**.
 
@@ -67,7 +67,8 @@ Le guide complet est dans `LISEZMOI.txt`, dans le zip.
 
 ## Limites connues
 
-- Le premier vrai test en ligne entre deux PC a révélé des bugs. Ils ont été corrigés, mais pas encore vérifiés dans une nouvelle partie entre deux PC.
+- Les vraies parties en ligne entre deux PC ont révélé des bugs. La version 0.1.2 les corrige dans nos tests sur un seul PC, mais ce n'est pas encore confirmé entre deux PC.
+- En ligne, un court délai reste visible sur l'allié, les orbes, le compteur de ressources, la vie et la réanimation.
 - La coop locale n'a pas été testée avec deux vraies manettes.
 - Une fois, pendant les tests, la vague suivante n'a pas démarré après la boutique dans une partie en ligne.
 - Une mise à jour du jeu peut casser le mod.

@@ -43,7 +43,7 @@ In Purgatory, you can revive your ally. You also share a **shockwave** gauge tha
 
 ## Installation
 
-You need Arms of God on Steam, on Windows. **Both players install the same version of the mod**, and must have the same version of the game.
+You need Arms of God on Steam, on Windows. **Both players install the same version of the mod** (different versions do not work together), and must have the same version of the game.
 
 1. Close the game.
 2. Download the zip from the [releases page](../../releases) and extract it.
@@ -55,7 +55,7 @@ You need Arms of God on Steam, on Windows. **Both players install the same versi
 
 ## How to play
 
-**Online:** the host clicks **COOP** → **HOST A GAME** → **INVITE A FRIEND**. The friend accepts the Steam invite, the host picks the mode, then both click **READY**.
+**Online:** the host clicks **COOP** → **HOST A GAME** → **INVITE A FRIEND**. The friend accepts the Steam invite, the host can change the mode with the **MODE** button, then both click **READY**.
 
 **On one PC:** connect two gamepads, or one gamepad plus keyboard and mouse. Click **COOP** → **PLAY TOGETHER HERE**.
 
@@ -65,7 +65,8 @@ The full guide is in `README.txt`, inside the zip.
 
 ## Known limits
 
-- Online play between two PCs had bugs in its first real test. They have been fixed since, but not yet confirmed in another game between two PCs.
+- Online play between two PCs had bugs in real games. Version 0.1.2 fixes them in our tests on one PC, but this is not yet confirmed between two PCs.
+- Online, a short delay remains on your ally, orbs, the resource counter, health and revives.
 - Local co-op has not been tested with two physical gamepads.
 - Once, in testing, the next wave did not start after the shop in an online game.
 - A game update can break the mod.
