@@ -54,6 +54,22 @@ Vote for your ultimate on the hero screen. If you disagree, a draw decides:
 
 ![The six ultimates: Shockwave, Judgement, Sanctuary, Time Stop, Resurrection, Holy Fury](images/ultimates-en.gif)
 
+## Ranks of power
+
+The stronger your Templar gets, the more it shows. Your rank grows with your level, weapons, blessings and stats. It is purely visual and gives no bonus.
+
+| Rank | Look |
+|---|---|
+| **Awakened** | A glow |
+| **Blessed** | Flames |
+| **Ardent** | Rings of energy |
+| **Exalted** | Lightning |
+| **Angel** | Small silver wings |
+| **Archangel** | Large golden wings and a golden aura |
+| **Seraph** | One great pair of wings, a halo and lightning |
+
+A wave of light marks each new rank, and your ultimate takes its color. If you go down, your wings shatter until you are revived. The results screen shows each player's rank and your best rank, which is kept on your PC.
+
 ## Installation
 
 You need Arms of God on Steam, on Windows. **Both players install the same version of the mod** (different versions do not work together), and must have the same version of the game.
@@ -83,6 +99,7 @@ The full guide is in `README.txt`, inside the zip.
 - Local co-op has only been tested with simulated gamepads, including rumble and unplugging.
 - In local co-op outside Purgatory, the chosen curse is only recorded on player 1.
 - Once, in testing, the next wave did not start after the shop in an online game.
+- The last two ranks of power have not been reached in a real run yet, so the strength they need is an estimate.
 - A game update can break the mod.
 
 ## Good to know

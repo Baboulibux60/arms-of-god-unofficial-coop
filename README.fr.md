@@ -56,6 +56,22 @@ Votez pour votre ultime à l'écran des personnages. En cas de désaccord, un ti
 
 ![Les six ultimes : Onde de choc, Jugement, Sanctuaire, Temps suspendu, Résurrection, Fureur sacrée](images/ultimates-fr.gif)
 
+## Paliers de puissance
+
+Plus votre templier devient fort, plus ça se voit. Votre palier dépend de votre niveau, de vos armes, de vos bénédictions et de vos attributs. Il est purement visuel et ne donne aucun bonus.
+
+| Palier | Apparence |
+|---|---|
+| **Éveillé** | Une lueur |
+| **Béni** | Des flammes |
+| **Ardent** | Des anneaux d'énergie |
+| **Exalté** | Des éclairs |
+| **Ange** | De petites ailes argentées |
+| **Archange** | De grandes ailes et une aura dorées |
+| **Séraphin** | Une seule grande paire d'ailes, une auréole et des éclairs |
+
+Une onde de lumière marque chaque nouveau palier, et votre ultime prend sa couleur. Si vous tombez, vos ailes se brisent jusqu'à ce qu'on vous relève. L'écran de fin montre le palier de chacun et votre meilleur palier, gardé sur votre PC.
+
 ## Installation
 
 Il faut Arms of God sur Steam, sous Windows. **Les deux joueurs installent la même version du mod** (deux versions différentes ne marchent pas ensemble) et doivent avoir la même version du jeu.
@@ -85,6 +101,7 @@ Le guide complet est dans `LISEZMOI.txt`, dans le zip.
 - La coop locale n'a été testée qu'avec des manettes simulées, y compris les vibrations et le débranchement.
 - En coop locale hors Purgatoire, la malédiction choisie n'est enregistrée que sur le joueur 1.
 - Une fois, pendant les tests, la vague suivante n'a pas démarré après la boutique dans une partie en ligne.
+- Les deux derniers paliers de puissance n'ont pas encore été atteints dans une vraie partie : la puissance qu'ils demandent est une estimation.
 - Une mise à jour du jeu peut casser le mod.
 
 ## Bon à savoir
