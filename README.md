@@ -1,0 +1,88 @@
+![Arms of God, unofficial co-op mod for two players](images/banner-en.jpg)
+
+# Arms of God – 2-Player Co-op Mod (unofficial)
+
+**English** · [Français](README.fr.md)
+
+Play **Arms of God** with a friend, online or on the same PC. Free fan-made mod by **Baboulibux**.
+
+### [⬇ Download the latest version](../../releases)
+
+![Two ways to play: online or on the same PC](images/coop-en.jpg)
+
+> **This is an early version.** It has mostly been tested with two copies of the game on one PC, so expect bugs. See [Known limits](#known-limits).
+
+## What it does
+
+- **Online co-op for 2**: each player has their own game and screen. You invite your friend through Steam.
+- **Local co-op for 2**: one shared screen, with a camera that follows both Templars.
+- **Your own build**: weapons, money and purchases are separate.
+- **Death isn't the end**: a fallen player returns next wave. The crusade ends if both die.
+- **Your rules**: enemy damage, health and numbers, wave length, shared or separate orbs and objectives.
+- **English and French**, following your game language.
+
+![Pick your Templars together, set your own rules, see your ally's build, compare your results](images/features-en.jpg)
+
+## Game modes
+
+![The five modes](images/modes-en.jpg)
+
+| Mode | What to expect |
+|---|---|
+| **Normal** | The game's own crusades, for two. |
+| **Surprise** | A different rule drawn at random every wave. |
+| **Purgatory** | The mod's own endless mode, for two or solo. Choose a safe or a cursed portal after each wave, and face a boss every 5 waves. |
+| **Endless** | The game's tower, for two. |
+| **Chaos** | The game's Chaos mode, for two. |
+
+![Purgatory: portals, bosses, pacts and revives](images/purgatory-en.jpg)
+
+In Purgatory, you can revive your ally and charge a **shockwave** together (B on a gamepad, R on a keyboard).
+
+![The shockwave](images/shockwave.gif)
+
+## Installation
+
+You need Arms of God on Steam, on Windows. **Both players install the same version of the mod**, and must have the same version of the game.
+
+1. Close the game.
+2. Download the zip from the [releases page](../../releases) and extract it.
+3. In Steam, right-click **Arms of God** → **Manage** → **Browse local files**.
+4. Copy the `ArmsOfGod` folder from the zip into the window that opens, and agree to merge the folders. `dwmapi.dll` must end up next to `ArmsOfGod-Win64-Shipping.exe`.
+5. Start the game from Steam as usual. A **COOP** button appears at the top right of the menu.
+
+**To uninstall**, delete `dwmapi.dll` and the `ue4ss` folder in `ArmsOfGod\Binaries\Win64`.
+
+## How to play
+
+**Online:** the host clicks **COOP** → **HOST A GAME** → **INVITE A FRIEND**. The friend accepts the Steam invite, the host picks the mode, then both click **READY**.
+
+**On one PC:** connect two gamepads, or one gamepad plus keyboard and mouse. Click **COOP** → **PLAY TOGETHER HERE**.
+
+**Purgatory alone:** click **COOP** → **SOLO PURGATORY**.
+
+The full guide is in `README.txt`, inside the zip.
+
+## Known limits
+
+- Online play between two PCs had bugs in its first real test. They have been fixed since, but not yet confirmed in another game between two PCs.
+- Local co-op has not been tested with two physical gamepads.
+- Once, in testing, the next wave did not start after the shop in an online game.
+- A game update can break the mod.
+
+## Good to know
+
+- Your antivirus may flag `dwmapi.dll`. It loads the mod into the game and comes from [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), an open-source mod loader.
+- The mod sends no scores to the game's Steam leaderboards.
+- The Supporter Pack armor colors stay reserved for its owners.
+- The screenshots were staged to show each feature.
+
+## Report a bug
+
+Open an [issue](../../issues) and say what you were doing, which mode you were in, and whether you were the host or the guest. The file `ArmsOfGod\Binaries\Win64\ue4ss\UE4SS.log` helps a lot. Issues are public and the log can contain folder paths from your PC, so check it before posting.
+
+## Credits
+
+- Mod by **Baboulibux**.
+- Mod loader: [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), MIT license (included in the zip).
+- **Arms of God** is made by Dark Jay Studio. This mod is not affiliated with or endorsed by the studio, and you need to own the game to use it.

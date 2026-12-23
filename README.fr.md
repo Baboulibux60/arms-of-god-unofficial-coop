@@ -1,0 +1,90 @@
+![Arms of God, mod coop non officiel à deux joueurs](images/banner-fr.jpg)
+
+# Arms of God – Mod coop à 2 joueurs (non officiel)
+
+[English](README.md) · **Français**
+
+Jouez à **Arms of God** avec un ami, en ligne ou sur le même PC. Mod de fan gratuit, créé par **Baboulibux**.
+
+### [⬇ Télécharger la dernière version](../../releases)
+
+![Deux façons de jouer : en ligne ou sur le même PC](images/coop-fr.jpg)
+
+> **C'est une première version.** Elle a surtout été testée avec deux copies du jeu sur un seul PC : attendez-vous à des bugs. Voir [Limites connues](#limites-connues).
+
+## Ce que fait le mod
+
+- **Coop en ligne à 2** : chacun a son jeu et son écran. On invite son ami par Steam.
+- **Coop locale à 2** : un écran commun, avec une caméra qui suit les deux templiers.
+- **Chacun son build** : armes, argent et achats sont séparés.
+- **On se relève** : un joueur mort revient à la vague suivante. La croisade s'arrête si les deux meurent.
+- **Vos règles** : dégâts, vie et nombre des monstres, durée des vagues, orbes et objectifs communs ou séparés.
+- **En français et en anglais**, selon la langue du jeu.
+
+![Choisir ses templiers ensemble, fixer ses règles, voir le build de son allié, comparer ses résultats](images/features-fr.jpg)
+
+*Les captures montrent le mod en anglais.*
+
+## Modes de jeu
+
+![Les cinq modes](images/modes-fr.jpg)
+
+| Mode | Ce qui vous attend |
+|---|---|
+| **Normal** | Les croisades du jeu, à deux. |
+| **Surprise** | Une règle différente tirée au sort à chaque vague. |
+| **Purgatoire** | Le mode sans fin du mod, à deux ou seul. Un portail sûr ou maudit au choix après chaque vague, et un boss toutes les 5 vagues. |
+| **Infini** | La tour du jeu, à deux. |
+| **Chaos** | Le mode Chaos du jeu, à deux. |
+
+![Purgatoire : portails, boss, pactes et réanimation](images/purgatory-fr.jpg)
+
+Dans Purgatoire, on peut relever son allié et charger à deux une **onde de choc** (B à la manette, R au clavier).
+
+![L'onde de choc](images/shockwave.gif)
+
+## Installation
+
+Il faut Arms of God sur Steam, sous Windows. **Les deux joueurs installent la même version du mod** et doivent avoir la même version du jeu.
+
+1. Fermez le jeu.
+2. Téléchargez le zip depuis la [page des versions](../../releases) et extrayez-le.
+3. Dans Steam, clic droit sur **Arms of God** → **Gérer** → **Parcourir les fichiers locaux**.
+4. Copiez le dossier `ArmsOfGod` du zip dans la fenêtre qui s'ouvre, et acceptez la fusion des dossiers. `dwmapi.dll` doit se trouver à côté de `ArmsOfGod-Win64-Shipping.exe`.
+5. Lancez le jeu depuis Steam, comme d'habitude. Un bouton **COOP** apparaît en haut à droite du menu.
+
+**Pour désinstaller**, supprimez `dwmapi.dll` et le dossier `ue4ss` dans `ArmsOfGod\Binaries\Win64`.
+
+## Comment jouer
+
+**En ligne :** l'hôte clique sur **COOP** → **CRÉER UNE PARTIE** → **INVITER UN AMI**. L'ami accepte l'invitation Steam, l'hôte choisit le mode, puis chacun clique sur **PRÊT**.
+
+**Sur un seul PC :** branchez deux manettes, ou une manette en plus du clavier et de la souris. Cliquez sur **COOP** → **JOUER À DEUX ICI**.
+
+**Purgatoire seul :** cliquez sur **COOP** → **PURGATOIRE EN SOLO**.
+
+Le guide complet est dans `LISEZMOI.txt`, dans le zip.
+
+## Limites connues
+
+- Le premier vrai test en ligne entre deux PC a révélé des bugs. Ils ont été corrigés, mais pas encore vérifiés dans une nouvelle partie entre deux PC.
+- La coop locale n'a pas été testée avec deux vraies manettes.
+- Une fois, pendant les tests, la vague suivante n'a pas démarré après la boutique dans une partie en ligne.
+- Une mise à jour du jeu peut casser le mod.
+
+## Bon à savoir
+
+- Votre antivirus peut signaler `dwmapi.dll`. Ce fichier charge le mod dans le jeu et vient d'[UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), un chargeur de mods open source.
+- Le mod n'envoie aucun score aux classements Steam du jeu.
+- Les couleurs d'armure du Supporter Pack restent réservées à ceux qui l'ont.
+- Les captures ont été mises en scène pour montrer chaque fonction.
+
+## Signaler un bug
+
+Ouvrez une [issue](../../issues) en précisant ce que vous faisiez, le mode de jeu, et si vous étiez l'hôte ou l'invité. Le fichier `ArmsOfGod\Binaries\Win64\ue4ss\UE4SS.log` aide beaucoup. Les issues sont publiques et ce fichier peut contenir des chemins de dossiers de votre PC : vérifiez-le avant de l'envoyer.
+
+## Crédits
+
+- Mod créé par **Baboulibux**.
+- Chargeur de mods : [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), licence MIT (incluse dans le zip).
+- **Arms of God** est un jeu de Dark Jay Studio. Ce mod n'est ni affilié au studio ni approuvé par lui, et il faut posséder le jeu pour l'utiliser.
