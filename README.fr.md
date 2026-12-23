@@ -96,6 +96,20 @@ Il faut Arms of God sur Steam, sous Windows. **Les deux joueurs installent la m�
 
 Le guide complet est dans `LISEZMOI.txt`, dans le zip.
 
+## Comment ça marche
+
+Le mod se greffe sur le jeu avec [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), un outil de mods pour les jeux Unreal Engine.
+
+**En ligne**, chacun fait tourner le jeu sur son PC :
+
+- **L'hôte décide.** La partie tourne sur son PC : monstres, dégâts reçus, gains et fin de chaque vague.
+- **L'invité n'attend pas.** Ses déplacements et ses tirs s'affichent tout de suite sur son écran, puis l'hôte les valide.
+- **Steam relie les deux PC.** Il envoie l'invitation et transporte les messages, mais ne décide rien.
+
+![Schéma du netcode : l'hôte décide, Steam transporte les messages, le jeu de l'invité réagit tout de suite et l'hôte valide](images/netcode-fr.png)
+
+**Sur un seul PC**, tout se passe dans le même jeu, sans réseau.
+
 ## Limites connues
 
 - Les vraies parties en ligne entre deux PC ont révélé des bugs. Ils sont corrigés dans nos tests sur un seul PC, mais ce n'est pas encore confirmé entre deux PC.
