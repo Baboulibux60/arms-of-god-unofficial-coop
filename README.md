@@ -52,7 +52,7 @@ Vote for your ultimate on the hero screen. If you disagree, a draw decides:
 | **Resurrection** | Raises your ally, or heals, and throws monsters back. |
 | **Holy Fury** | You both shoot and move faster for 10 seconds. |
 
-![The shockwave](images/shockwave.gif)
+![The six ultimates: Shockwave, Judgement, Sanctuary, Time Stop, Resurrection, Holy Fury](images/ultimates-en.gif)
 
 ## Installation
 

@@ -54,7 +54,7 @@ Votez pour votre ultime à l'écran des personnages. En cas de désaccord, un ti
 | **Résurrection** | Relève votre allié, ou soigne, et repousse les monstres. |
 | **Fureur sacrée** | Vous tirez et bougez plus vite pendant 10 secondes. |
 
-![L'onde de choc](images/shockwave.gif)
+![Les six ultimes : Onde de choc, Jugement, Sanctuaire, Temps suspendu, Résurrection, Fureur sacrée](images/ultimates-fr.gif)
 
 ## Installation
 
