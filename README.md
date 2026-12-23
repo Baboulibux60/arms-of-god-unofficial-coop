@@ -37,7 +37,7 @@ Play **Arms of God** with a friend, online or on the same PC. Free fan-made mod 
 
 ![Purgatory: portals, bosses, pacts and revives](images/purgatory-en.jpg)
 
-In Purgatory, you can revive your ally and charge a **shockwave** together (B on a gamepad, R on a keyboard).
+In Purgatory, you can revive your ally. You also share a **shockwave** gauge that fills as you fight, faster with every kill, even when you are far apart. Once it is full, either player can set it off (B on a gamepad, R on a keyboard).
 
 ![The shockwave](images/shockwave.gif)
 

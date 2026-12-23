@@ -39,7 +39,7 @@ Jouez à **Arms of God** avec un ami, en ligne ou sur le même PC. Mod de fan gr
 
 ![Purgatoire : portails, boss, pactes et réanimation](images/purgatory-fr.jpg)
 
-Dans Purgatoire, on peut relever son allié et charger à deux une **onde de choc** (B à la manette, R au clavier).
+Dans Purgatoire, on peut relever son allié. Vous partagez aussi une jauge d'**onde de choc**, qui se remplit en combattant, plus vite à chaque monstre tué, même loin l'un de l'autre. Pleine, l'un ou l'autre peut la déclencher (B à la manette, R au clavier).
 
 ![L'onde de choc](images/shockwave.gif)
 
