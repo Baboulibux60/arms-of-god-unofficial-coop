@@ -15,7 +15,7 @@ Jouez à **Arms of God** avec un ami, en ligne ou sur le même PC. Mod de fan gr
 ## Ce que fait le mod
 
 - **Coop en ligne à 2** : chacun a son jeu et son écran. On invite son ami par Steam.
-- **Coop locale à 2** : un écran commun, avec une caméra qui suit les deux templiers.
+- **Coop locale à 2** : un écran commun, avec une caméra qui suit les deux templiers. Chacun a sa propre boutique, et sa vie, ses âmes et son niveau à l'écran.
 - **Chacun son build** : armes, argent et achats sont séparés.
 - **On se relève** : un joueur mort revient à la vague suivante. La croisade s'arrête si les deux meurent.
 - **Vos règles** : dégâts, vie et nombre des monstres, durée des vagues, orbes et objectifs communs ou séparés.
@@ -82,7 +82,8 @@ Le guide complet est dans `LISEZMOI.txt`, dans le zip.
 
 - Les vraies parties en ligne entre deux PC ont révélé des bugs. Ils sont corrigés dans nos tests sur un seul PC, mais ce n'est pas encore confirmé entre deux PC.
 - En ligne, un court délai reste visible sur l'allié, les orbes, le compteur de ressources, la vie et la réanimation.
-- La coop locale n'a pas été testée avec deux vraies manettes.
+- La coop locale n'a été testée qu'avec des manettes simulées, y compris les vibrations et le débranchement.
+- En coop locale hors Purgatoire, la malédiction choisie n'est enregistrée que sur le joueur 1.
 - Une fois, pendant les tests, la vague suivante n'a pas démarré après la boutique dans une partie en ligne.
 - Une mise à jour du jeu peut casser le mod.
 

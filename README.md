@@ -15,7 +15,7 @@ Play **Arms of God** with a friend, online or on the same PC. Free fan-made mod 
 ## What it does
 
 - **Online co-op for 2**: each player has their own game and screen. You invite your friend through Steam.
-- **Local co-op for 2**: one shared screen, with a camera that follows both Templars.
+- **Local co-op for 2**: one shared screen, with a camera that follows both Templars. Each player has their own shop, and their own health, souls and level on screen.
 - **Your own build**: weapons, money and purchases are separate.
 - **Death isn't the end**: a fallen player returns next wave. The crusade ends if both die.
 - **Your rules**: enemy damage, health and numbers, wave length, shared or separate orbs and objectives.
@@ -80,7 +80,8 @@ The full guide is in `README.txt`, inside the zip.
 
 - Online play between two PCs had bugs in real games. They are fixed in our tests on one PC, but this is not yet confirmed between two PCs.
 - Online, a short delay remains on your ally, orbs, the resource counter, health and revives.
-- Local co-op has not been tested with two physical gamepads.
+- Local co-op has only been tested with simulated gamepads, including rumble and unplugging.
+- In local co-op outside Purgatory, the chosen curse is only recorded on player 1.
 - Once, in testing, the next wave did not start after the shop in an online game.
 - A game update can break the mod.
 
