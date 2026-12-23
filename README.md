@@ -70,6 +70,8 @@ The stronger your Templar gets, the more it shows. Your rank grows with your lev
 
 A wave of light marks each new rank, and your ultimate takes its color. If you go down, your wings shatter until you are revived. The results screen shows each player's rank and your best rank, which is kept on your PC.
 
+![The seven ranks of power: Awakened, Blessed, Ardent, Exalted, Angel, Archangel, Seraph](images/ranks-en.gif)
+
 ## Installation
 
 You need Arms of God on Steam, on Windows. **Both players install the same version of the mod** (different versions do not work together), and must have the same version of the game.

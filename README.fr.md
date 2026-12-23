@@ -72,6 +72,8 @@ Plus votre templier devient fort, plus ça se voit. Votre palier dépend de votr
 
 Une onde de lumière marque chaque nouveau palier, et votre ultime prend sa couleur. Si vous tombez, vos ailes se brisent jusqu'à ce qu'on vous relève. L'écran de fin montre le palier de chacun et votre meilleur palier, gardé sur votre PC.
 
+![Les sept paliers de puissance : Éveillé, Béni, Ardent, Exalté, Ange, Archange, Séraphin](images/ranks-fr.gif)
+
 ## Installation
 
 Il faut Arms of God sur Steam, sous Windows. **Les deux joueurs installent la même version du mod** (deux versions différentes ne marchent pas ensemble) et doivent avoir la même version du jeu.
