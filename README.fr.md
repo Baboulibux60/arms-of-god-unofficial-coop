@@ -19,6 +19,8 @@ Jouez à **Arms of God** avec un ami, en ligne ou sur le même PC. Mod de fan gr
 - **Chacun son build** : armes, argent et achats sont séparés.
 - **On se relève** : un joueur mort revient à la vague suivante. La croisade s'arrête si les deux meurent.
 - **Vos règles** : dégâts, vie et nombre des monstres, durée des vagues, orbes et objectifs communs ou séparés.
+- **Gardez le contact en ligne** : une flèche et une barre de vie pour votre allié, des messages rapides, une pause commune et des ressources à donner à la boutique.
+- **Rejouer** : relancez une partie avec les mêmes personnages, armes et réglages.
 - **En français et en anglais**, selon la langue du jeu.
 
 ![Choisir ses templiers ensemble, fixer ses règles, voir le build de son allié, comparer ses résultats](images/features-fr.jpg)
@@ -39,7 +41,18 @@ Jouez à **Arms of God** avec un ami, en ligne ou sur le même PC. Mod de fan gr
 
 ![Purgatoire : portails, boss, pactes et réanimation](images/purgatory-fr.jpg)
 
-Dans Purgatoire, on peut relever son allié. Vous partagez aussi une jauge d'**onde de choc**, qui se remplit en combattant, plus vite à chaque monstre tué, même loin l'un de l'autre. Pleine, l'un ou l'autre peut la déclencher (B à la manette, R au clavier).
+Dans Purgatoire, on peut relever son allié. Vous partagez aussi une jauge d'**ultime**, qui se remplit en combattant, plus vite à chaque monstre tué, même loin l'un de l'autre. Quand elle est pleine, l'un ou l'autre peut déclencher l'ultime (B à la manette, R au clavier).
+
+Votez pour votre ultime à l'écran des personnages. En cas de désaccord, un tirage au sort décide :
+
+| Ultime | Effet |
+|---|---|
+| **Onde de choc** | Balaie tout ce qui vous entoure. |
+| **Jugement** | Douze piliers de feu tombent sur les monstres les plus forts. |
+| **Sanctuaire** | Soigne et réduit les dégâts de moitié pendant 8 secondes. |
+| **Temps suspendu** | Les monstres sont presque figés pendant 7 secondes. Les boss sont seulement ralentis. |
+| **Résurrection** | Relève votre allié, ou soigne, et repousse les monstres. |
+| **Fureur sacrée** | Vous tirez et bougez plus vite pendant 10 secondes. |
 
 ![L'onde de choc](images/shockwave.gif)
 
@@ -67,8 +80,9 @@ Le guide complet est dans `LISEZMOI.txt`, dans le zip.
 
 ## Limites connues
 
-- Les vraies parties en ligne entre deux PC ont révélé des bugs. La version 0.1.2 les corrige dans nos tests sur un seul PC, mais ce n'est pas encore confirmé entre deux PC.
+- Les vraies parties en ligne entre deux PC ont révélé des bugs. Ils sont corrigés dans nos tests sur un seul PC, mais ce n'est pas encore confirmé entre deux PC.
 - En ligne, un court délai reste visible sur l'allié, les orbes, le compteur de ressources, la vie et la réanimation.
+- L'ultime Jugement n'a pas été essayée sur un vrai boss.
 - La coop locale n'a pas été testée avec deux vraies manettes.
 - Une fois, pendant les tests, la vague suivante n'a pas démarré après la boutique dans une partie en ligne.
 - Une mise à jour du jeu peut casser le mod.

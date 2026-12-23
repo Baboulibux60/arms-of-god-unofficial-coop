@@ -19,6 +19,8 @@ Play **Arms of God** with a friend, online or on the same PC. Free fan-made mod 
 - **Your own build**: weapons, money and purchases are separate.
 - **Death isn't the end**: a fallen player returns next wave. The crusade ends if both die.
 - **Your rules**: enemy damage, health and numbers, wave length, shared or separate orbs and objectives.
+- **Stay in touch online**: an arrow and a health bar for your ally, quick messages, a shared pause, and resources to give in the shop.
+- **Play again**: start a new game with the same heroes, weapons and settings.
 - **English and French**, following your game language.
 
 ![Pick your Templars together, set your own rules, see your ally's build, compare your results](images/features-en.jpg)
@@ -37,7 +39,18 @@ Play **Arms of God** with a friend, online or on the same PC. Free fan-made mod 
 
 ![Purgatory: portals, bosses, pacts and revives](images/purgatory-en.jpg)
 
-In Purgatory, you can revive your ally. You also share a **shockwave** gauge that fills as you fight, faster with every kill, even when you are far apart. Once it is full, either player can set it off (B on a gamepad, R on a keyboard).
+In Purgatory, you can revive your ally. You also share an **ultimate** gauge that fills as you fight, faster with every kill, even when you are far apart. Once it is full, either player can set it off (B on a gamepad, R on a keyboard).
+
+Vote for your ultimate on the hero screen. If you disagree, a draw decides:
+
+| Ultimate | Effect |
+|---|---|
+| **Shockwave** | Sweeps away everything around you. |
+| **Judgement** | Twelve pillars of fire fall on the strongest monsters. |
+| **Sanctuary** | Heals and halves damage for 8 seconds. |
+| **Time Stop** | Monsters almost stand still for 7 seconds. Bosses are only slowed. |
+| **Resurrection** | Raises your ally, or heals, and throws monsters back. |
+| **Holy Fury** | You both shoot and move faster for 10 seconds. |
 
 ![The shockwave](images/shockwave.gif)
 
@@ -65,8 +78,9 @@ The full guide is in `README.txt`, inside the zip.
 
 ## Known limits
 
-- Online play between two PCs had bugs in real games. Version 0.1.2 fixes them in our tests on one PC, but this is not yet confirmed between two PCs.
+- Online play between two PCs had bugs in real games. They are fixed in our tests on one PC, but this is not yet confirmed between two PCs.
 - Online, a short delay remains on your ally, orbs, the resource counter, health and revives.
+- The Judgement ultimate has not been tried on a real boss.
 - Local co-op has not been tested with two physical gamepads.
 - Once, in testing, the next wave did not start after the shop in an online game.
 - A game update can break the mod.
